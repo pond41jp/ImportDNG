@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 pond41jp
 # Fetch an official MSVC embeddable CPython plus rawpy/numpy wheels.
 # GIMP's bundled Python is MinGW, so those wheels cannot be imported in-process.
 $ErrorActionPreference = "Stop"

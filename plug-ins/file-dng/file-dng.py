@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 pond41jp
 
 # GIMP 3 plug-in: load Adobe DNG via a LibRaw (rawpy) helper process.
 # GIMP's Windows Python is MinGW, so official rawpy wheels run in a bundled

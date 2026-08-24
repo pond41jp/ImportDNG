@@ -1,3 +1,5 @@
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 pond41jp
 # Copy the DNG loader into GIMP's user plug-ins folder.
 # This GIMP install is 3.2.x, so the default destination is %APPDATA%\GIMP\3.2.
 $ErrorActionPreference = "Stop"

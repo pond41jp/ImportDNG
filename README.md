@@ -4,6 +4,8 @@ GIMP 3 で Adobe DNG (`.dng`) を **ファイル > 開く** から読み込む�
 
 Windows 向けです。GIMP 同梱の Python は MinGW 製のため、公式 rawpy wheel はプラグインプロセス内では使えません。MSVC 版の埋め込み CPython を同梱し、そこでデコードします。
 
+License: [MIT](LICENSE). Third-party notices: [THIRD_PARTY.md](THIRD_PARTY.md).
+
 [日本語](#日本語) · [English](#english)
 
 ---
@@ -81,6 +83,20 @@ GIMP 3.2 なら `%APPDATA%\GIMP\3.2\plug-ins\file-dng\` です。
   `vendor-deps.ps1` は埋め込み Python と numpy を取得するため、プラグインフォルダは数十 MB になります。これらのバイナリは Git には含めていません。
 - **改変しないもの**  
   `C:\Program Files\GIMP 3` は変更しません。
+
+### ライセンス
+
+このリポジトリのソースコードは [MIT License](LICENSE) です。自由に利用・改変・再配布できます。
+
+使っているライブラリはいずれも MIT と両立します。
+
+- **rawpy**: MIT
+- **LibRaw**（rawpy の wheel に含まれる）: LGPL-2.1 または CDDL-1.0（公式 wheel は GPL のデモザイクパックを含まない）
+- **NumPy**: BSD-3-Clause
+- **埋め込み CPython**: PSF License
+- **libgimp**（GIMP 3 プラグイン API）: LGPLv3+。GIMP 公式の LICENSE では、libgimp / PDB 経由のプラグインは GPL 本体との「単なる集合」であり、プラグイン側を GPL にする必要はない、としています。
+
+`vendor-deps.ps1` で取得するバイナリはそれぞれの元ライセンスのままです。詳細は [THIRD_PARTY.md](THIRD_PARTY.md) を参照してください。
 
 ---
 
@@ -161,3 +177,17 @@ There is no develop UI (exposure, white balance sliders, and so on). v1 always u
   `vendor-deps.ps1` downloads embeddable Python and numpy, so the plug-in folder is tens of MB. Those binaries are not stored in Git.
 - **Install location**  
   Nothing under `C:\Program Files\GIMP 3` is modified.
+
+### License
+
+This repository’s source is the [MIT License](LICENSE).
+
+All libraries we use are MIT-compatible:
+
+- **rawpy**: MIT
+- **LibRaw** (bundled in rawpy wheels): LGPL-2.1 or CDDL-1.0 (official wheels omit the GPL demosaic packs)
+- **NumPy**: BSD-3-Clause
+- **Embeddable CPython**: PSF License
+- **libgimp** (GIMP 3 plug-in API): LGPLv3+. GIMP’s LICENSE treats plug-ins that talk to GIMP through libgimp/PDB as mere aggregation, so they do not have to be GPL.
+
+Binaries fetched by `vendor-deps.ps1` keep their own licenses. See [THIRD_PARTY.md](THIRD_PARTY.md).

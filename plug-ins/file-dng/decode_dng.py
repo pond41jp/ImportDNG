@@ -1,4 +1,6 @@
 #!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+# Copyright (c) 2026 pond41jp
 """Decode a DNG with rawpy (MSVC CPython helper, not GIMP's MinGW Python)."""
 
 import argparse
