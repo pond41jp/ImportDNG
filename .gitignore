@@ -1,0 +1,8 @@
+.wheels/
+plug-ins/file-dng/vendor/
+plug-ins/file-dng/runtime/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+Thumbs.db
